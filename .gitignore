@@ -1,0 +1,15 @@
+# Dependencies
+/vendor/
+
+# Binaries for programs
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.[568]
+*.test
+
+# Output of the build process
+/analogy
